@@ -1,0 +1,6 @@
+server:
+  port: 8083
+
+#gemini:
+#  api-key: AIzaSyDJzzBDBL1IDLwSErWu69hTLufMXgIjGjA
+#  model: models/text-bison-001

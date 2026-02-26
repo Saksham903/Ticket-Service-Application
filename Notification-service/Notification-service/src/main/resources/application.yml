@@ -1,0 +1,18 @@
+spring:
+  kafka:
+    consumer:
+      group-id: notification-group
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+        spring.json.value.default.type: com.example.Notification_service.Dto.TicketEventDTO
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: saksham12082002.sharma@gmail.com
+    password: rasf pdol zeyy dkvo
+
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true

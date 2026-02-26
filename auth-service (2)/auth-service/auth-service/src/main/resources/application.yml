@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/authdb
+    username: postgres
+    password: Saksham123@
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: saksham12082002.sharma@gmail.com
+    password: pbtu tvkr ppcb emmv
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8081
+jwt:
+  secret: c6d8aaa1-a4dc-4c91-bbf9-94852e7e017a
+  expiration: 900000
+redis:
+  host: localhost
+  port: 6379
+  timeout: 2000ms
+
